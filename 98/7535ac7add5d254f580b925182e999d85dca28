@@ -1,0 +1,21 @@
+README.md
+  s_1ccc10c9435746::t_cb8ff0bd2cd688 97
+  s_1ccc10c9435746::t_658c78d518e6a8 98-99,103,108-109
+  s_1ccc10c9435746::t_1ac5cc71ec05e9 107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "987535ac7add5d254f580b925182e999d85dca28",
+  "prompts": {},
+  "sessions": {
+    "s_1ccc10c9435746": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fe9da831-1686-4982-9471-67723ac2087f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Bogdan Mihaila <bmihaila@blackduck.com>"
+    }
+  }
+}
