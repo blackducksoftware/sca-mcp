@@ -94,16 +94,19 @@ in an env var can be read by all of them. Each server looks for its token in thi
 3. `~/.blackduck/bdsca-token` or `~/.blackduck/bdba-token`, read when neither of the two above
    is set
 
-To keep tokens out of the environment, save each one in a file that only your own user can read:
+To keep tokens out of the environment, save each one in a file that only your own user can read.
+Create the directory and the empty files, then open each file in an editor and paste the token.
+Do not put the token on a command line, as the shell keeps it in its history:
 
 ```bash
 mkdir -p ~/.blackduck && chmod 700 ~/.blackduck
-printf '%s' "<bdsca-api-token>" > ~/.blackduck/bdsca-token
-printf '%s' "<bdba-api-token>" > ~/.blackduck/bdba-token
+touch ~/.blackduck/bdsca-token ~/.blackduck/bdba-token
 chmod 600 ~/.blackduck/bdsca-token ~/.blackduck/bdba-token
 ```
 
-and configure only the URLs. The `health_check` tool shows where the token came from.
+The file must hold only the token; a trailing newline or spaces are ignored. Create only the files for the servers you use.
+
+Configure only the URLs. The `health_check` tool shows where the token came from.
 
 ### Data sent to your LLM provider
 
