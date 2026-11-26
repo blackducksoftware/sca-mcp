@@ -1,0 +1,19 @@
+docs/bdba.md
+  s_1ccc10c9435746::t_fdbb08ad97c87f 3,5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bad423f95039b2227b638cb77a0aa6014b3ffb45",
+  "prompts": {},
+  "sessions": {
+    "s_1ccc10c9435746": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fe9da831-1686-4982-9471-67723ac2087f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Bogdan Mihaila <bmihaila@blackduck.com>"
+    }
+  }
+}
